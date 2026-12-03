@@ -1,5 +1,7 @@
 # The Fixed Membrane Eigenvalue Problem
 
++ T. A. Driscoll, **Eigenmodes of Isospectral Drums**, [SIAM REV. Vol. 39, No. 1, pp. 1–17, March 1997](https://doi.org/10.1137/S0036144595285069)
+
 ## 1. Physical setting
 
 Consider an elastic membrane (an idealised drum head) that occupies a bounded planar region $\Omega \subset \mathbb{R}^2$ at rest. The boundary $\partial\Omega$ is clamped, so the membrane cannot move there. Let $u(x,y,t)$ denote the small transverse displacement of the membrane. For small amplitudes, $u$ obeys the two-dimensional wave equation
