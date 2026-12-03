@@ -1,6 +1,7 @@
 # The Fixed Membrane Eigenvalue Problem
 
-+ T. A. Driscoll, **Eigenmodes of Isospectral Drums**, [SIAM REV. Vol. 39, No. 1, pp. 1–17, March 1997](https://doi.org/10.1137/S0036144595285069)
++ M Kac, **Can One Hear the Shape of a Drum?**, [The American Mathematical Monthly, Vol. 73, pp. 1-23 (1966)](https://doi.org/10.2307/2313748)
++ T. A. Driscoll, **Eigenmodes of Isospectral Drums**, [SIAM REV., Vol. 39, pp. 1-17, (1997)](https://doi.org/10.1137/S0036144595285069)
 
 ## 1. Physical setting
 
