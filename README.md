@@ -1,8 +1,8 @@
 # The Fixed Membrane Eigenvalue Problem
 
-+ M Kac, **Can One Hear the Shape of a Drum?**, [The American Mathematical Monthly, vol. 73, pp. 1-23 (1966)](https://doi.org/10.2307/2313748)
++ M. Kac, **Can One Hear the Shape of a Drum?**, [The American Mathematical Monthly vol. 73, pp. 1-23 (1966)](https://doi.org/10.2307/2313748)
 + C. Gordon, D. Webb, S. Wolpert, **Isospectral plane domains and surfaces via Riemannian orbifold**, [Invent Math vol. 110, pp. 1–22 (1992)](https://doi.org/10.1007/BF01231320)
-+ T. A. Driscoll, **Eigenmodes of Isospectral Drums**, [SIAM REV., vol. 39, pp. 1-17, (1997)](https://doi.org/10.1137/S0036144595285069)
++ T. A. Driscoll, **Eigenmodes of Isospectral Drums**, [SIAM REV. vol. 39, pp. 1-17, (1997)](https://doi.org/10.1137/S0036144595285069)
 + [libmesh/examples/eigenproblems/eigenproblems_ex3/eigenproblems_ex3.C](https://github.com/libMesh/libmesh/tree/master/examples/eigenproblems/eigenproblems_ex3)
 
 ## 1. Physical setting
