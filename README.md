@@ -2,6 +2,7 @@
 
 + M Kac, **Can One Hear the Shape of a Drum?**, [The American Mathematical Monthly, Vol. 73, pp. 1-23 (1966)](https://doi.org/10.2307/2313748)
 + T. A. Driscoll, **Eigenmodes of Isospectral Drums**, [SIAM REV., Vol. 39, pp. 1-17, (1997)](https://doi.org/10.1137/S0036144595285069)
++ [libmesh/examples/eigenproblems/eigenproblems_ex3/eigenproblems_ex3.C](https://github.com/libMesh/libmesh/tree/master/examples/eigenproblems/eigenproblems_ex3)
 
 ## 1. Physical setting
 
