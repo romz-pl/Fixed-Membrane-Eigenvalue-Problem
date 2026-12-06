@@ -7,6 +7,8 @@
 + C. Gordon, D. Webb, S. Wolpert, **Isospectral plane domains and surfaces via Riemannian orbifold**, [Invent Math vol. 110, pp. 1–22 (1992)](https://doi.org/10.1007/BF01231320)
   
 + T. A. Driscoll, **Eigenmodes of Isospectral Drums**, [SIAM REV. vol. 39, pp. 1-17, (1997)](https://doi.org/10.1137/S0036144595285069)
+
++ D.S. Grebenkov, B.-T. Nguyen, **Geometrical structure of laplacian eigenfunctions**, [SIAM Review vol. 55, pp. 601-667 (2013)](https://doi.org/10.1137/120880173)
   
 + [libmesh/examples/eigenproblems/eigenproblems_ex3/eigenproblems_ex3.C](https://github.com/libMesh/libmesh/tree/master/examples/eigenproblems/eigenproblems_ex3)
 
